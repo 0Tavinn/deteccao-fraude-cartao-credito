@@ -1,0 +1,9 @@
+# Dataset (lido pelo link no notebook; passa do limite de 100 MB do GitHub)
+creditcard.csv
+*.csv
+
+# Ambiente local
+.venv/
+.tmp/
+__pycache__/
+.ipynb_checkpoints/
